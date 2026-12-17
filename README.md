@@ -87,3 +87,4 @@ New creators land on the **Bookings first-time intro (C0 alt)**. Existing creato
 
 - **Vercel**: import the repository — framework preset **Vite**, build command `npm run build`, output directory `dist`. `vercel.json` already contains the SPA rewrite.
 - **Render / Netlify**: static site with build command `npm run build` and publish directory `dist`; add an SPA rewrite of `/*` → `/index.html`.
+# creators-app
